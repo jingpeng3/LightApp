@@ -10,26 +10,26 @@
     "typecheck": "tsc -b"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^5.3.0",
-    "@fontsource/ibm-plex-sans": "^5.3.0",
-    "@fontsource/instrument-serif": "^5.3.0",
-    "@tanstack/react-table": "^8.21.3",
-    "@tanstack/react-virtual": "^3.14.26",
-    "lucide-react": "^1.70.0",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@fontsource/ibm-plex-sans": "^6.0.1",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@tanstack/react-table": "^9.3.8",
+    "@tanstack/react-virtual": "^3.15.5",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-force-graph-2d": "^1.29.2",
+    "react-force-graph-2d": "^1.29.4",
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.4",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.2.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "tailwindcss": "^4.3.4",
-    "typescript": "^5.9.3",
-    "vite": "^8.3.6"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }
